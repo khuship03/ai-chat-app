@@ -6,7 +6,7 @@ An AI-powered chat application built with React + Vite, integrated with the Open
 
 ## Live Demo
 
-[View Live App](https://your-app.vercel.app) 
+[View Live App](https://ai-chat-dqe6nk4yc-ks-projects-d782a4b0.vercel.app/) 
 
 ---
 
